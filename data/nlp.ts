@@ -280,7 +280,7 @@ const rawSchedule: ScheduleRow[] = [
   { week: 12, date: "Fri 11/13", topic: "Paper Discussion 2", materials: readings(paper(P.consentCrisis), paper(P.diffAware)) },
 
   { week: 13, date: "Mon 11/16", topic: "Data-Centric NLP", materials: optional(P.dataAttrSurvey, P.datasheets, P.dolma), slides: "/slides/wm_fa26_cs680_nlp_lec23_datacentricnlp.pdf" },
-  { week: 13, date: "Wed 11/18", topic: "Interpretability", materials: material(readings(jm(10)), optional(P.attnNotExpl, P.attnNotNotExpl)) },
+  { week: 13, date: "Wed 11/18", topic: "Interpretability", materials: material(readings(jm(10)), optional(P.attnNotExpl, P.attnNotNotExpl)), slides: "/slides/wm_fa26_cs680_nlp_lec24_interpretability.pdf" },
   { week: 13, date: "Fri 11/20", topic: "Paper Discussion 3", materials: readings(paper(P.selfInstruct), paper(P.caa)) },
 
   { week: 14, date: "Mon 11/23", topic: "Outro" },
