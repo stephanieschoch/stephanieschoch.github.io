@@ -229,6 +229,9 @@ const P = {
     "Consent in Crisis: The Rapid Decline of the AI Data Commons"],
   diffAware: ["Difference Awareness", "https://aclanthology.org/2025.acl-long.341/",
     "Fairness through Difference Awareness: Measuring Desired Group Discrimination in LLMs"],
+  // NYT Opinion video essay. nytimes.com blocks automated requests; the page loads fine in a browser.
+  likeHuman: ["Writing ‘Like a Human’ (NYT)", "https://www.nytimes.com/2026/11/22/opinion/ai-writing-technology-human-colonialism.html",
+    "What Does It Actually Mean to Write ‘Like a Human’? (NYT Opinion video essay)"],
 } as const satisfies Record<string, Paper>;
 
 const rawSchedule: ScheduleRow[] = [
@@ -288,7 +291,7 @@ const rawSchedule: ScheduleRow[] = [
   { week: 14, date: "Fri 11/27", topic: "No Class - Thanksgiving Break" },
 
   { week: 15, date: "Mon 11/30", topic: "Final Project Presentations" },
-  { week: 15, date: "Wed 12/02", topic: "Final Project Presentations" },
+  { week: 15, date: "Wed 12/02", topic: "Final Project Presentations", materials: optional(P.likeHuman) },
   { week: 15, date: "Fri 12/04", topic: "Final Project Presentations" },
 ];
 
@@ -300,7 +303,7 @@ const rawSchedule: ScheduleRow[] = [
  * Move this date forward as the semester progresses. Set it to "" to show
  * everything, or to the first session to hide everything.
  */
-export const materialsVisibleThrough = "Fri 11/20";
+export const materialsVisibleThrough = "Wed 12/02";
 
 /**
  * Suggested papers are revealed on their own schedule, always at or behind
